@@ -1,0 +1,22 @@
+# Python 3.10 or newer. Minimum versions are the ones this project was tested with.
+
+# OpenAI API client and settings
+openai>=1.30
+python-dotenv>=1.0
+# PDF extraction
+pymupdf>=1.28
+# Knowledge graph and retrieval
+networkx>=3.4
+chromadb>=1.5
+sentence-transformers>=6.0
+rank-bm25>=0.2.2
+tqdm>=4.66
+# Web app
+streamlit>=1.40
+pyvis>=0.3.2
+
+# Running download_models.ipynb (Jupyter; VS Code needs only ipykernel)
+notebook>=7
+
+# Optional, only for push_to_neo4j.py
+neo4j>=5
